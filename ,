@@ -1,0 +1,9 @@
+v0 = 10.0   # Velocidade inicial (ex: 10 m/s)
+a = -9.8
+for i in range (21):
+    t = i * 0.1
+    v = v0 + a * t
+    print (t, v)
+    of v <= 0:
+        print ("atingiu altura maxima.")
+        break

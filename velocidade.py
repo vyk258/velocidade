@@ -1,6 +1,12 @@
-g=9.8
-vi=0
-t=3
-v=vi-g*t
-v=v*3.6 # em km/h
-print (f"v={v:.2f} km/h")
+v0 = 10.0   # Velocidade inicial
+a = -9.8    # Aceleração (gravidade)
+
+# 2. Executar a simulação no tempo
+for i in range(21):
+    t = i * 0.1
+    v = v0 + a * t
+    print(t, v)
+    
+    if v <= 0:
+        print("Atingiu a altura máxima (velocidade zera/fica negativa).")
+        break
